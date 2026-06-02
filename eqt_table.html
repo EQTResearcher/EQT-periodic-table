@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EQT 能量子 · 质量子周期表</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Noto+Serif+SC:wght@400;600;900&family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root{
+  --bg:#0a0e16; --panel:#111722; --line:#1f2a3a; --ink:#e8edf5; --dim:#7e8ba3;
+  --strong:#ff5c5c; --weak:#ff9d3c; --em:#ffe14d; --mass:#b07bff;
+  --gravity:#4fb6ff; --dark_m:#3fd9a0; --dark_e:#5d6cff;
+  --quark:#ff7a59; --lepton:#5ec8ff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Noto Serif SC',serif;
+  background-image:radial-gradient(circle at 15% 10%,rgba(176,123,255,.08),transparent 40%),
+   radial-gradient(circle at 85% 90%,rgba(79,182,255,.07),transparent 45%);
+  min-height:100vh;padding:clamp(16px,4vw,48px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{text-align:center;margin-bottom:40px;position:relative}
+.kick{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.45em;
+  color:var(--dim);text-transform:uppercase;margin-bottom:14px}
+h1{font-family:'Cormorant Garamond',serif;font-weight:600;
+  font-size:clamp(38px,7vw,76px);line-height:.95;letter-spacing:.01em}
+h1 .cn{font-family:'Noto Serif SC';font-weight:900;display:block;font-size:.62em;margin-top:6px;letter-spacing:.05em}
+.sub{color:var(--dim);font-size:14px;margin-top:18px;font-style:italic;font-family:'Cormorant Garamond'}
+.formula{font-family:'JetBrains Mono';font-size:13px;color:var(--em);margin-top:10px;letter-spacing:.05em}
+
+.tabs{display:flex;gap:4px;justify-content:center;margin:36px 0 8px;
+  background:var(--panel);border:1px solid var(--line);border-radius:100px;padding:5px;width:fit-content;margin-inline:auto}
+.tab{font-family:'JetBrains Mono';font-size:12px;letter-spacing:.15em;padding:11px 26px;
+  border:none;background:none;color:var(--dim);cursor:pointer;border-radius:100px;transition:.35s;text-transform:uppercase}
+.tab.on{background:linear-gradient(135deg,#1d2738,#141a26);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+
+.section-title{font-family:'Cormorant Garamond';font-size:26px;text-align:center;margin:34px 0 6px;font-weight:600}
+.section-desc{text-align:center;color:var(--dim);font-size:13px;margin-bottom:28px;max-width:620px;margin-inline:auto;line-height:1.7}
+
+/* spectrum axis */
+.axis{display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono';font-size:10px;
+  color:var(--dim);margin:0 0 22px;letter-spacing:.1em}
+.axis .bar{flex:1;height:2px;background:linear-gradient(90deg,#5d6cff,#4fb6ff,#3fd9a0,#ffe14d,#ff9d3c,#ff5c5c)}
+
+.grid{display:grid;gap:14px}
+.grid.energon{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.grid.masson{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+
+.cell{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:18px;cursor:pointer;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;
+  opacity:0;animation:rise .6s forwards}
+@keyframes rise{to{opacity:1;transform:translateY(0)}}
+.cell{transform:translateY(16px)}
+.cell:hover{transform:translateY(-5px);border-color:var(--ac);box-shadow:0 14px 40px -12px var(--ac)}
+.cell::before{content:'';position:absolute;inset:0 auto 0 0;width:4px;background:var(--ac)}
+.cell .badge{position:absolute;top:14px;right:14px;font-family:'JetBrains Mono';font-size:9px;
+  letter-spacing:.12em;padding:3px 9px;border-radius:100px;background:rgba(255,255,255,.05);color:var(--dim);text-transform:uppercase}
+.cell .sym{font-family:'JetBrains Mono';font-weight:700;font-size:32px;color:var(--ac);line-height:1}
+.cell .nm{font-size:15px;font-weight:600;margin:8px 0 14px}
+.cell .freq{font-family:'JetBrains Mono';font-size:19px;color:var(--ink);letter-spacing:.02em}
+.cell .freq small{color:var(--dim);font-size:11px}
+.cell .meta{font-size:11px;color:var(--dim);margin-top:6px;line-height:1.6}
+.cell .gen{font-family:'JetBrains Mono';font-size:10px;color:var(--ac);letter-spacing:.1em;margin-top:10px}
+
+.pred .badge{background:rgba(255,255,255,.04);border:1px dashed var(--ac);color:var(--ac)}
+.pred{border-style:dashed}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(5,8,13,.82);backdrop-filter:blur(6px);
+  display:none;align-items:center;justify-content:center;padding:24px;z-index:50}
+.modal.on{display:flex}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;max-width:480px;width:100%;
+  padding:34px;position:relative;border-top:4px solid var(--ac)}
+.card .x{position:absolute;top:18px;right:22px;background:none;border:none;color:var(--dim);font-size:22px;cursor:pointer}
+.card .csym{font-family:'JetBrains Mono';font-size:48px;color:var(--ac);font-weight:700}
+.card .cnm{font-size:22px;font-weight:600;margin:4px 0 22px}
+.row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row span:first-child{color:var(--dim)}
+.row span:last-child{font-family:'JetBrains Mono';text-align:right}
+
+.note{margin-top:46px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--em);
+  border-radius:12px;padding:20px 24px;font-size:12.5px;color:var(--dim);line-height:1.85}
+.note b{color:var(--em);font-weight:600}
+.note code{font-family:'JetBrains Mono';color:var(--ink);background:rgba(255,255,255,.05);padding:1px 6px;border-radius:4px}
+footer{text-align:center;margin-top:40px;color:var(--dim);font-size:11px;font-family:'JetBrains Mono';letter-spacing:.1em}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kick">Energy Quantum Theory · 能量子理论</div>
+  <h1>Energon &amp; Masson<span class="cn">能量子 · 质量子周期表</span></h1>
+  <div class="formula">E = hƒ = mc²  ⟹  ƒ = mc²/h</div>
+  <div class="sub">以频率为统一坐标，组织传力玻色子与有质量费米子的全谱图景</div>
+</header>
+
+<div class="tabs">
+  <button class="tab on" data-t="energon">能量子 ENERGON</button>
+  <button class="tab" data-t="masson">质量子 MASSON</button>
+</div>
+
+<!-- ENERGON -->
+<section id="energon">
+  <div class="section-title">能量子周期表 · 传力玻色子</div>
+  <div class="section-desc">无静质量或作为媒介的玻色子，能量由 ƒ 直接决定（E=hƒ）。按相互作用类型与频段排列，低频长程 → 高频短程。虚线卡片为理论预测对象。</div>
+  <div class="axis"><span>10⁻³³ Hz</span><div class="bar"></div><span>10²⁵ Hz</span></div>
+  <div class="grid energon" id="eg"></div>
+</section>
+
+<!-- MASSON -->
+<section id="masson" class="hidden">
+  <div class="section-title">质量子周期表 · 有质量费米子</div>
+  <div class="section-desc">具静质量的费米子，经等效频率 ƒ=mc²/h 纳入同一频率坐标，按三代结构排列。所有频率由 PDG 2024 质量值程序重算。</div>
+  <div class="axis"><span>10¹⁴ Hz</span><div class="bar"></div><span>10²⁵ Hz</span></div>
+  <div class="grid masson" id="mg"></div>
+</section>
+
+<div class="modal" id="modal"><div class="card" id="card"></div></div>
+
+<div class="note">
+  <b>数据说明 ·</b> 质量子等效频率全部由 <code>ƒ = mc²/h</code> 程序重算，质量取 <b>PDG 2024</b> 中心值（中微子取上限），物理常数取 CODATA 精确定义值。
+  本表已修正原稿中 <b>6 处</b>等效频率误算：顶夸克（原值偏小 100 倍）、底夸克（偏小 10 倍）、上/下夸克及缪/陶中微子（各偏大 10 倍）。
+  胶子频率为依强子结合能反推的等效值；W/Z、希格斯频率依其质量经同一公式算得（W≈1.9×10²⁵, Z≈2.2×10²⁵, H≈3.0×10²⁵ Hz）。
+</div>
+<footer>KAISHENG LI · LONGJI LI — EQT FRAMEWORK · 频率 / 密度 / 梯度 / 凝结 / 共演化</footer>
+</div>
+
+<script>
+const DATA = {"massons": [{"sym": "u", "name": "上夸克", "kind": "quark", "gen": 1, "mass": "2.16 MeV", "freq": 5.2228567629034226e+20}, {"sym": "d", "name": "下夸克", "kind": "quark", "gen": 1, "mass": "4.70 MeV", "freq": 1.1364549437799115e+21}, {"sym": "e", "name": "电子", "kind": "lepton", "gen": 1, "mass": "0.511 MeV", "freq": 1.235589963816689e+20}, {"sym": "νe", "name": "电中微子", "kind": "lepton", "gen": 1, "mass": "<2 eV", "freq": 483597848416983.6}, {"sym": "c", "name": "粲夸克", "kind": "quark", "gen": 2, "mass": "1.273 GeV", "freq": 3.078100305174101e+23}, {"sym": "s", "name": "奇夸克", "kind": "quark", "gen": 2, "mass": "93.5 MeV", "freq": 2.2608199413493987e+22}, {"sym": "μ", "name": "缪子", "kind": "lepton", "gen": 2, "mass": "105.7 MeV", "freq": 2.5548081529516867e+22}, {"sym": "νμ", "name": "缪中微子", "kind": "lepton", "gen": 2, "mass": "<0.17 MeV", "freq": 4.11058171154436e+19}, {"sym": "t", "name": "顶夸克", "kind": "quark", "gen": 3, "mass": "172.6 GeV", "freq": 4.172724035065943e+25}, {"sym": "b", "name": "底夸克", "kind": "quark", "gen": 3, "mass": "4.183 GeV", "freq": 1.0114448999641212e+24}, {"sym": "τ", "name": "陶子", "kind": "lepton", "gen": 3, "mass": "1776.9 MeV", "freq": 4.2965976239379536e+23}, {"sym": "ντ", "name": "陶中微子", "kind": "lepton", "gen": 3, "mass": "<0.8 MeV", "freq": 1.9343913936679345e+20}], "energons": [{"sym": "g", "name": "胶子", "force": "strong", "status": "已知", "freq": 1e+20, "frange": "~10²⁰ Hz", "energy": "~1 GeV", "range": "~10⁻¹⁵ m", "coup": "~1", "sig": "夸克禁闭成强子"}, {"sym": "W/Z", "name": "W/Z玻色子", "force": "weak", "status": "已知", "freq": 2e+25, "frange": "~2×10²⁵ Hz", "energy": "80–91 GeV", "range": "~10⁻¹⁸ m", "coup": "~10⁻²", "sig": "味变过程, β衰变"}, {"sym": "γ", "name": "光子", "force": "em", "status": "已知", "freq": 1000000000000000.0, "frange": "10¹⁰–10²⁰ Hz", "energy": "10⁻⁵–10⁴ eV", "range": "∞ (1/r²)", "coup": "1/137", "sig": "电荷相互作用"}, {"sym": "H", "name": "希格斯玻色子", "force": "mass", "status": "已知", "freq": 3.02e+25, "frange": "~3×10²⁵ Hz", "energy": "125 GeV", "range": "~10⁻¹⁸ m", "coup": "—", "sig": "质量生成机制"}, {"sym": "G", "name": "引力子", "force": "gravity", "status": "假设", "freq": 100, "frange": "<10³ Hz", "energy": "<10⁻¹² eV", "range": "∞", "coup": "~10⁻³⁹", "sig": "宏观物质聚集"}, {"sym": "A'", "name": "暗光子", "force": "dark_m", "status": "预测", "freq": 1000000.0, "frange": "10³–10¹⁰ Hz", "energy": "10⁻¹²–10⁻⁵ eV", "range": "未知", "coup": "<10⁻³", "sig": "暗物质相互作用"}, {"sym": "φ", "name": "暴胀子/标量场", "force": "dark_e", "status": "预测", "freq": 1e-20, "frange": "10⁻⁴–10⁻³³ Hz", "energy": "10⁻³⁷–10⁻²⁸ eV", "range": "宇宙尺度", "coup": "未知", "sig": "宇宙加速膨胀"}]};
+const forceMap={strong:["强力","var(--strong)"],weak:["弱力","var(--weak)"],em:["电磁力","var(--em)"],
+ mass:["质量生成","var(--mass)"],gravity:["引力","var(--gravity)"],dark_m:["暗物质","var(--dark_m)"],dark_e:["暗能量","var(--dark_e)"]};
+const genName={1:"第一代",2:"第二代",3:"第三代"};
+
+function sci(f){
+  if(f===0)return"0";
+  const e=Math.floor(Math.log10(f)); const m=(f/Math.pow(10,e));
+  const sup=String(e).replace(/-/g,'⁻').replace(/[0-9]/g,d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d]);
+  return m.toFixed(2)+"×10"+sup;
+}
+
+function renderEnergon(){
+  const g=document.getElementById('eg'); g.innerHTML='';
+  // 按频率从低到高排序，呈现谱坐标
+  const arr=[...DATA.energons].sort((a,b)=>a.freq-b.freq);
+  arr.forEach((d,i)=>{
+    const[fn,col]=forceMap[d.force];
+    const pred=d.status!=="已知";
+    const el=document.createElement('div');
+    el.className='cell'+(pred?' pred':'');
+    el.style.cssText=`--ac:${col};animation-delay:${i*70}ms`;
+    el.innerHTML=`<div class="badge">${fn}</div>
+      <div class="sym">${d.sym}</div><div class="nm">${d.name}</div>
+      <div class="freq">${d.frange}</div>
+      <div class="meta">能量 ${d.energy}<br>作用范围 ${d.range} · α≈${d.coup}</div>
+      <div class="gen">${d.status}</div>`;
+    el.onclick=()=>showE(d,fn,col);
+    g.appendChild(el);
+  });
+}
+function renderMasson(){
+  const g=document.getElementById('mg'); g.innerHTML='';
+  const arr=[...DATA.massons].sort((a,b)=>a.gen-b.gen || b.freq-a.freq);
+  arr.forEach((d,i)=>{
+    const col=d.kind==='quark'?'var(--quark)':'var(--lepton)';
+    const el=document.createElement('div');
+    el.className='cell';
+    el.style.cssText=`--ac:${col};animation-delay:${i*55}ms`;
+    el.innerHTML=`<div class="badge">${d.kind==='quark'?'夸克':'轻子'}</div>
+      <div class="sym">${d.sym}</div><div class="nm">${d.name}</div>
+      <div class="freq">${sci(d.freq)}<small> Hz</small></div>
+      <div class="meta">静质量 ${d.mass}</div>
+      <div class="gen">${genName[d.gen]}</div>`;
+    el.onclick=()=>showM(d,col);
+    g.appendChild(el);
+  });
+}
+function showE(d,fn,col){
+  document.getElementById('card').style.cssText=`--ac:${col}`;
+  document.getElementById('card').innerHTML=`<button class="x" onclick="closeM()">×</button>
+   <div class="csym" style="color:${col}">${d.sym}</div><div class="cnm">${d.name}</div>
+   <div class="row"><span>相互作用</span><span>${fn}</span></div>
+   <div class="row"><span>状态</span><span>${d.status}</span></div>
+   <div class="row"><span>频率范围</span><span>${d.frange}</span></div>
+   <div class="row"><span>能量</span><span>${d.energy}</span></div>
+   <div class="row"><span>作用范围</span><span>${d.range}</span></div>
+   <div class="row"><span>耦合常数</span><span>${d.coup}</span></div>
+   <div class="row"><span>物理意义</span><span>${d.sig}</span></div>`;
+  document.getElementById('modal').classList.add('on');
+}
+function showM(d,col){
+  const f=d.freq;
+  document.getElementById('card').style.cssText=`--ac:${col}`;
+  document.getElementById('card').innerHTML=`<button class="x" onclick="closeM()">×</button>
+   <div class="csym" style="color:${col}">${d.sym}</div><div class="cnm">${d.name}</div>
+   <div class="row"><span>类别</span><span>${d.kind==='quark'?'夸克 Quark':'轻子 Lepton'}</span></div>
+   <div class="row"><span>世代</span><span>${genName[d.gen]}</span></div>
+   <div class="row"><span>静质量 (PDG)</span><span>${d.mass}</span></div>
+   <div class="row"><span>等效频率</span><span>${sci(f)} Hz</span></div>
+   <div class="row"><span>计算式</span><span>ƒ = mc²/h</span></div>`;
+  document.getElementById('modal').classList.add('on');
+}
+function closeM(){document.getElementById('modal').classList.remove('on')}
+document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')closeM()};
+
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+  t.classList.add('on');
+  const tt=t.dataset.t;
+  document.getElementById('energon').classList.toggle('hidden',tt!=='energon');
+  document.getElementById('masson').classList.toggle('hidden',tt!=='masson');
+});
+renderEnergon(); renderMasson();
+</script>
+</body>
+</html>

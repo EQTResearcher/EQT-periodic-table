@@ -1,0 +1,186 @@
+{
+ "massons": [
+  {
+   "sym": "u",
+   "name": "Up quark",
+   "kind": "quark",
+   "gen": 1,
+   "mass": "2.16 MeV",
+   "freq": 5.2228567629034226e+20
+  },
+  {
+   "sym": "d",
+   "name": "Down quark",
+   "kind": "quark",
+   "gen": 1,
+   "mass": "4.70 MeV",
+   "freq": 1.1364549437799115e+21
+  },
+  {
+   "sym": "e",
+   "name": "Electron",
+   "kind": "lepton",
+   "gen": 1,
+   "mass": "0.511 MeV",
+   "freq": 1.235589963816689e+20
+  },
+  {
+   "sym": "νe",
+   "name": "Electron neutrino",
+   "kind": "lepton",
+   "gen": 1,
+   "mass": "<2 eV",
+   "freq": 483597848416983.6
+  },
+  {
+   "sym": "c",
+   "name": "Charm quark",
+   "kind": "quark",
+   "gen": 2,
+   "mass": "1.273 GeV",
+   "freq": 3.078100305174101e+23
+  },
+  {
+   "sym": "s",
+   "name": "Strange quark",
+   "kind": "quark",
+   "gen": 2,
+   "mass": "93.5 MeV",
+   "freq": 2.2608199413493987e+22
+  },
+  {
+   "sym": "μ",
+   "name": "Muon",
+   "kind": "lepton",
+   "gen": 2,
+   "mass": "105.7 MeV",
+   "freq": 2.5548081529516867e+22
+  },
+  {
+   "sym": "νμ",
+   "name": "Muon neutrino",
+   "kind": "lepton",
+   "gen": 2,
+   "mass": "<0.17 MeV",
+   "freq": 4.11058171154436e+19
+  },
+  {
+   "sym": "t",
+   "name": "Top quark",
+   "kind": "quark",
+   "gen": 3,
+   "mass": "172.6 GeV",
+   "freq": 4.172724035065943e+25
+  },
+  {
+   "sym": "b",
+   "name": "Bottom quark",
+   "kind": "quark",
+   "gen": 3,
+   "mass": "4.183 GeV",
+   "freq": 1.0114448999641212e+24
+  },
+  {
+   "sym": "τ",
+   "name": "Tau",
+   "kind": "lepton",
+   "gen": 3,
+   "mass": "1776.9 MeV",
+   "freq": 4.2965976239379536e+23
+  },
+  {
+   "sym": "ντ",
+   "name": "Tau neutrino",
+   "kind": "lepton",
+   "gen": 3,
+   "mass": "<0.8 MeV",
+   "freq": 1.9343913936679345e+20
+  }
+ ],
+ "energons": [
+  {
+   "sym": "g",
+   "name": "Gluon",
+   "force": "strong",
+   "status": "observed",
+   "freq": 1e+20,
+   "frange": "~1e20 Hz",
+   "energy": "~1 GeV",
+   "range": "~10⁻¹⁵ m",
+   "coup": "~1",
+   "sig": "Confines quarks into hadrons"
+  },
+  {
+   "sym": "W/Z",
+   "name": "W / Z bosons",
+   "force": "weak",
+   "status": "observed",
+   "freq": 2e+25,
+   "frange": "~2e25 Hz",
+   "energy": "80–91 GeV",
+   "range": "~10⁻¹⁸ m",
+   "coup": "~10⁻²",
+   "sig": "Flavor change, β decay"
+  },
+  {
+   "sym": "γ",
+   "name": "Photon",
+   "force": "em",
+   "status": "observed",
+   "freq": 1000000000000000.0,
+   "frange": "1e10–1e20 Hz",
+   "energy": "10⁻⁵–10⁴ eV",
+   "range": "∞ (1/r²)",
+   "coup": "1/137",
+   "sig": "Acts on electric charge"
+  },
+  {
+   "sym": "H",
+   "name": "Higgs boson",
+   "force": "mass",
+   "status": "observed",
+   "freq": 3.02e+25,
+   "frange": "~3e25 Hz",
+   "energy": "125 GeV",
+   "range": "~10⁻¹⁸ m",
+   "coup": "—",
+   "sig": "Mass-generation mechanism"
+  },
+  {
+   "sym": "G",
+   "name": "Graviton",
+   "force": "gravity",
+   "status": "hypothetical",
+   "freq": 100,
+   "frange": "<1e3 Hz",
+   "energy": "<10⁻¹² eV",
+   "range": "∞",
+   "coup": "~10⁻³⁹",
+   "sig": "Aggregates matter at large scale"
+  },
+  {
+   "sym": "A'",
+   "name": "Dark photon",
+   "force": "dark_m",
+   "status": "predicted",
+   "freq": 1000000.0,
+   "frange": "1e3–1e10 Hz",
+   "energy": "10⁻¹²–10⁻⁵ eV",
+   "range": "未知",
+   "coup": "<10⁻³",
+   "sig": "Dark-matter interaction"
+  },
+  {
+   "sym": "φ",
+   "name": "Inflaton / scalar",
+   "force": "dark_e",
+   "status": "predicted",
+   "freq": 1e-20,
+   "frange": "1e-4–1e-33 Hz",
+   "energy": "10⁻³⁷–10⁻²⁸ eV",
+   "range": "宇宙尺度",
+   "coup": "未知",
+   "sig": "Accelerating cosmic expansion"
+  }
+ ]
+}

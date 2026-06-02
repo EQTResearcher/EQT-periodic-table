@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2700" viewBox="0 0 1800 2700" font-family="DejaVu Sans">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e16"/><stop offset="1" stop-color="#0d1320"/></linearGradient>
+<linearGradient id="spec" x1="0" y1="1" x2="0" y2="0">
+ <stop offset="0" stop-color="#5d6cff"/><stop offset="0.25" stop-color="#4fb6ff"/><stop offset="0.45" stop-color="#3fd9a0"/>
+ <stop offset="0.62" stop-color="#ffe14d"/><stop offset="0.82" stop-color="#ff9d3c"/><stop offset="1" stop-color="#ff5c5c"/></linearGradient>
+<radialGradient id="vig" cx="0.5" cy="0.4" r="0.85"><stop offset="0.5" stop-color="#b07bff" stop-opacity="0.06"/><stop offset="1" stop-color="#b07bff" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1800" height="2700" fill="url(#bg)"/><rect width="1800" height="2700" fill="url(#vig)"/>
+<text x="900.0" y="120" text-anchor="middle" font-size="56" font-weight="700" fill="#e8edf5" letter-spacing="2">The Energon &amp; Masson</text>
+<text x="900.0" y="180" text-anchor="middle" font-size="44" font-weight="700" fill="#e8edf5" letter-spacing="6">Periodic Tables</text>
+<text x="900.0" y="232" text-anchor="middle" font-size="26" fill="#ffe14d" font-family="DejaVu Sans Mono">E = h&#402; = mc&#178;  &#8658;  &#402; = mc&#178;/h</text>
+<text x="900.0" y="278" text-anchor="middle" font-size="22" fill="#7e8ba3">A single frequency axis for forces (left) and matter (right)</text>
+<rect x="895.0" y="380" width="10" height="2160" rx="5" fill="url(#spec)" filter="url(#glow)"/>
+<line x1="90" y1="2540" x2="1710" y2="2540" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="2548" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">-34</tspan></text>
+<line x1="90" y1="2324" x2="1710" y2="2324" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="2332" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">-28</tspan></text>
+<line x1="90" y1="2108" x2="1710" y2="2108" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="2116" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">-22</tspan></text>
+<line x1="90" y1="1892" x2="1710" y2="1892" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1900" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">-16</tspan></text>
+<line x1="90" y1="1676" x2="1710" y2="1676" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1684" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">-10</tspan></text>
+<line x1="90" y1="1460" x2="1710" y2="1460" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1468" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">-4</tspan></text>
+<line x1="90" y1="1244" x2="1710" y2="1244" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1252" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">2</tspan></text>
+<line x1="90" y1="1028" x2="1710" y2="1028" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1036" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">8</tspan></text>
+<line x1="90" y1="812" x2="1710" y2="812" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="820" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">14</tspan></text>
+<line x1="90" y1="596" x2="1710" y2="596" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="604" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">20</tspan></text>
+<line x1="90" y1="380" x2="1710" y2="380" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="388" font-size="21" fill="#5a6680" font-family="DejaVu Sans Mono">10<tspan font-size="13" dy="-8">26</tspan></text>
+<text x="900.0" y="328" text-anchor="middle" font-size="19" fill="#ff7a6b" font-weight="600">&#9650; High frequency &#183; high energy &#183; short range (nuclear scale)</text>
+<text x="900.0" y="2586" text-anchor="middle" font-size="19" fill="#6675c8" font-weight="600">&#9660; Low frequency &#183; low energy &#183; long range (cosmic scale)</text>
+<text x="922" y="2564" font-size="17" fill="#7e8ba3">&#402; (Hz)</text>
+<path d="M 894 2036 L 768 2036 L 750 2036" fill="none" stroke="#5d6cff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="2036" r="6" fill="#5d6cff" filter="url(#glow)"/>
+<rect x="430" y="1982" width="320" height="108" rx="13" fill="#111722" stroke="#5d6cff" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="744" y="1982" width="6" height="108" rx="3" fill="#5d6cff"/>
+<text x="450" y="2032" font-size="34" font-weight="700" fill="#5d6cff" font-family="DejaVu Sans Mono">φ</text>
+<text x="526" y="2020" font-size="23" font-weight="600" fill="#e8edf5">Inflaton / scalar</text>
+<text x="526" y="2046" font-size="16" fill="#9aa6bd">Dark energy &#183; 1e-4–1e-33 Hz</text>
+<text x="450" y="2074" font-size="15" fill="#7e8ba3">Accelerating cosmic expansion &#183; predicted</text>
+<path d="M 894 1244 L 768 1244 L 750 1244" fill="none" stroke="#4fb6ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="1244" r="6" fill="#4fb6ff" filter="url(#glow)"/>
+<rect x="430" y="1190" width="320" height="108" rx="13" fill="#111722" stroke="#4fb6ff" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="744" y="1190" width="6" height="108" rx="3" fill="#4fb6ff"/>
+<text x="450" y="1240" font-size="34" font-weight="700" fill="#4fb6ff" font-family="DejaVu Sans Mono">G</text>
+<text x="526" y="1228" font-size="23" font-weight="600" fill="#e8edf5">Graviton</text>
+<text x="526" y="1254" font-size="16" fill="#9aa6bd">Gravity &#183; &lt;1e3 Hz</text>
+<text x="450" y="1282" font-size="15" fill="#7e8ba3">Aggregates matter at large scale &#183; hypothetical</text>
+<path d="M 894 1100 L 768 1100 L 750 1100" fill="none" stroke="#3fd9a0" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="1100" r="6" fill="#3fd9a0" filter="url(#glow)"/>
+<rect x="430" y="1046" width="320" height="108" rx="13" fill="#111722" stroke="#3fd9a0" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="744" y="1046" width="6" height="108" rx="3" fill="#3fd9a0"/>
+<text x="450" y="1096" font-size="34" font-weight="700" fill="#3fd9a0" font-family="DejaVu Sans Mono">A'</text>
+<text x="526" y="1084" font-size="23" font-weight="600" fill="#e8edf5">Dark photon</text>
+<text x="526" y="1110" font-size="16" fill="#9aa6bd">Dark matter &#183; 1e3–1e10 Hz</text>
+<text x="450" y="1138" font-size="15" fill="#7e8ba3">Dark-matter interaction &#183; predicted</text>
+<path d="M 894 776 L 768 776 L 750 776" fill="none" stroke="#ffe14d" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="776" r="6" fill="#ffe14d" filter="url(#glow)"/>
+<rect x="430" y="722" width="320" height="108" rx="13" fill="#111722" stroke="#ffe14d" stroke-width="2"/>
+<rect x="744" y="722" width="6" height="108" rx="3" fill="#ffe14d"/>
+<text x="450" y="772" font-size="34" font-weight="700" fill="#ffe14d" font-family="DejaVu Sans Mono">γ</text>
+<text x="526" y="760" font-size="23" font-weight="600" fill="#e8edf5">Photon</text>
+<text x="526" y="786" font-size="16" fill="#9aa6bd">Electromagnetic &#183; 1e10–1e20 Hz</text>
+<text x="450" y="814" font-size="15" fill="#7e8ba3">Acts on electric charge &#183; observed</text>
+<path d="M 894 596 L 768 596 L 750 635" fill="none" stroke="#ff5c5c" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="596" r="6" fill="#ff5c5c" filter="url(#glow)"/>
+<rect x="430" y="581" width="320" height="108" rx="13" fill="#111722" stroke="#ff5c5c" stroke-width="2"/>
+<rect x="744" y="581" width="6" height="108" rx="3" fill="#ff5c5c"/>
+<text x="450" y="631" font-size="34" font-weight="700" fill="#ff5c5c" font-family="DejaVu Sans Mono">g</text>
+<text x="526" y="619" font-size="23" font-weight="600" fill="#e8edf5">Gluon</text>
+<text x="526" y="645" font-size="16" fill="#9aa6bd">Strong &#183; ~1e20 Hz</text>
+<text x="450" y="673" font-size="15" fill="#7e8ba3">Confines quarks into hadrons &#183; observed</text>
+<path d="M 894 405 L 768 405 L 750 517" fill="none" stroke="#ff9d3c" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="405" r="6" fill="#ff9d3c" filter="url(#glow)"/>
+<rect x="430" y="463" width="320" height="108" rx="13" fill="#111722" stroke="#ff9d3c" stroke-width="2"/>
+<rect x="744" y="463" width="6" height="108" rx="3" fill="#ff9d3c"/>
+<text x="450" y="513" font-size="34" font-weight="700" fill="#ff9d3c" font-family="DejaVu Sans Mono">W/Z</text>
+<text x="526" y="501" font-size="23" font-weight="600" fill="#e8edf5">W / Z bosons</text>
+<text x="526" y="527" font-size="16" fill="#9aa6bd">Weak &#183; ~2e25 Hz</text>
+<text x="450" y="555" font-size="15" fill="#7e8ba3">Flavor change, β decay &#183; observed</text>
+<path d="M 894 399 L 768 399 L 750 404" fill="none" stroke="#b07bff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="399" r="6" fill="#b07bff" filter="url(#glow)"/>
+<rect x="430" y="350" width="320" height="108" rx="13" fill="#111722" stroke="#b07bff" stroke-width="2"/>
+<rect x="744" y="350" width="6" height="108" rx="3" fill="#b07bff"/>
+<text x="450" y="400" font-size="34" font-weight="700" fill="#b07bff" font-family="DejaVu Sans Mono">H</text>
+<text x="526" y="388" font-size="23" font-weight="600" fill="#e8edf5">Higgs boson</text>
+<text x="526" y="414" font-size="16" fill="#9aa6bd">Mass-giving &#183; ~3e25 Hz</text>
+<text x="450" y="442" font-size="15" fill="#7e8ba3">Mass-generation mechanism &#183; observed</text>
+<text x="90" y="358" font-size="22" font-weight="700" fill="#b07bff">&#9664; ENERGON (forces)</text>
+<path d="M 906 787 L 1032 787 L 1050 1560" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="787" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="1511" width="320" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="1511" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1072" y="1561" font-size="32" font-weight="700" fill="#5ec8ff" font-family="DejaVu Sans Mono">νe</text>
+<text x="1142" y="1547" font-size="21" font-weight="600" fill="#e8edf5">Electron neutrino</text>
+<text x="1142" y="1571" font-size="15" fill="#9aa6bd">&lt;2 eV &#183; Gen I &#183; Lepton</text>
+<text x="1072" y="1597" font-size="15" fill="#5ec8ff" font-family="DejaVu Sans Mono">&#402; &#8776; 4.8e14 Hz</text>
+<path d="M 906 610 L 1032 610 L 1050 1454" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="610" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="1405" width="320" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="1405" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1072" y="1455" font-size="32" font-weight="700" fill="#5ec8ff" font-family="DejaVu Sans Mono">νμ</text>
+<text x="1142" y="1441" font-size="21" font-weight="600" fill="#e8edf5">Muon neutrino</text>
+<text x="1142" y="1465" font-size="15" fill="#9aa6bd">&lt;0.17 MeV &#183; Gen II &#183; Lepton</text>
+<text x="1072" y="1491" font-size="15" fill="#5ec8ff" font-family="DejaVu Sans Mono">&#402; &#8776; 4.1e19 Hz</text>
+<path d="M 906 593 L 1032 593 L 1050 1348" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="593" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="1299" width="320" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="1299" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1072" y="1349" font-size="32" font-weight="700" fill="#5ec8ff" font-family="DejaVu Sans Mono">e</text>
+<text x="1142" y="1335" font-size="21" font-weight="600" fill="#e8edf5">Electron</text>
+<text x="1142" y="1359" font-size="15" fill="#9aa6bd">0.511 MeV &#183; Gen I &#183; Lepton</text>
+<text x="1072" y="1385" font-size="15" fill="#5ec8ff" font-family="DejaVu Sans Mono">&#402; &#8776; 1.2e20 Hz</text>
+<path d="M 906 586 L 1032 586 L 1050 1242" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="586" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="1193" width="320" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="1193" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1072" y="1243" font-size="32" font-weight="700" fill="#5ec8ff" font-family="DejaVu Sans Mono">ντ</text>
+<text x="1142" y="1229" font-size="21" font-weight="600" fill="#e8edf5">Tau neutrino</text>
+<text x="1142" y="1253" font-size="15" fill="#9aa6bd">&lt;0.8 MeV &#183; Gen III &#183; Lepton</text>
+<text x="1072" y="1279" font-size="15" fill="#5ec8ff" font-family="DejaVu Sans Mono">&#402; &#8776; 1.9e20 Hz</text>
+<path d="M 906 570 L 1032 570 L 1050 1136" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="570" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="1087" width="320" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="1087" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1072" y="1137" font-size="32" font-weight="700" fill="#ff7a59" font-family="DejaVu Sans Mono">u</text>
+<text x="1142" y="1123" font-size="21" font-weight="600" fill="#e8edf5">Up quark</text>
+<text x="1142" y="1147" font-size="15" fill="#9aa6bd">2.16 MeV &#183; Gen I &#183; Quark</text>
+<text x="1072" y="1173" font-size="15" fill="#ff7a59" font-family="DejaVu Sans Mono">&#402; &#8776; 5.2e20 Hz</text>
+<path d="M 906 558 L 1032 558 L 1050 1030" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="558" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="981" width="320" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="981" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1072" y="1031" font-size="32" font-weight="700" fill="#ff7a59" font-family="DejaVu Sans Mono">d</text>
+<text x="1142" y="1017" font-size="21" font-weight="600" fill="#e8edf5">Down quark</text>
+<text x="1142" y="1041" font-size="15" fill="#9aa6bd">4.70 MeV &#183; Gen I &#183; Quark</text>
+<text x="1072" y="1067" font-size="15" fill="#ff7a59" font-family="DejaVu Sans Mono">&#402; &#8776; 1.1e21 Hz</text>
+<path d="M 906 511 L 1032 511 L 1050 924" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="511" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="875" width="320" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="875" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1072" y="925" font-size="32" font-weight="700" fill="#ff7a59" font-family="DejaVu Sans Mono">s</text>
+<text x="1142" y="911" font-size="21" font-weight="600" fill="#e8edf5">Strange quark</text>
+<text x="1142" y="935" font-size="15" fill="#9aa6bd">93.5 MeV &#183; Gen II &#183; Quark</text>
+<text x="1072" y="961" font-size="15" fill="#ff7a59" font-family="DejaVu Sans Mono">&#402; &#8776; 2.3e22 Hz</text>
+<path d="M 906 509 L 1032 509 L 1050 818" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="509" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="769" width="320" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="769" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1072" y="819" font-size="32" font-weight="700" fill="#5ec8ff" font-family="DejaVu Sans Mono">μ</text>
+<text x="1142" y="805" font-size="21" font-weight="600" fill="#e8edf5">Muon</text>
+<text x="1142" y="829" font-size="15" fill="#9aa6bd">105.7 MeV &#183; Gen II &#183; Lepton</text>
+<text x="1072" y="855" font-size="15" fill="#5ec8ff" font-family="DejaVu Sans Mono">&#402; &#8776; 2.6e22 Hz</text>
+<path d="M 906 470 L 1032 470 L 1050 712" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="470" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="663" width="320" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="663" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1072" y="713" font-size="32" font-weight="700" fill="#ff7a59" font-family="DejaVu Sans Mono">c</text>
+<text x="1142" y="699" font-size="21" font-weight="600" fill="#e8edf5">Charm quark</text>
+<text x="1142" y="723" font-size="15" fill="#9aa6bd">1.273 GeV &#183; Gen II &#183; Quark</text>
+<text x="1072" y="749" font-size="15" fill="#ff7a59" font-family="DejaVu Sans Mono">&#402; &#8776; 3.1e23 Hz</text>
+<path d="M 906 465 L 1032 465 L 1050 606" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="465" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="557" width="320" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="557" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1072" y="607" font-size="32" font-weight="700" fill="#5ec8ff" font-family="DejaVu Sans Mono">τ</text>
+<text x="1142" y="593" font-size="21" font-weight="600" fill="#e8edf5">Tau</text>
+<text x="1142" y="617" font-size="15" fill="#9aa6bd">1776.9 MeV &#183; Gen III &#183; Lepton</text>
+<text x="1072" y="643" font-size="15" fill="#5ec8ff" font-family="DejaVu Sans Mono">&#402; &#8776; 4.3e23 Hz</text>
+<path d="M 906 452 L 1032 452 L 1050 500" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="452" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="451" width="320" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="451" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1072" y="501" font-size="32" font-weight="700" fill="#ff7a59" font-family="DejaVu Sans Mono">b</text>
+<text x="1142" y="487" font-size="21" font-weight="600" fill="#e8edf5">Bottom quark</text>
+<text x="1142" y="511" font-size="15" fill="#9aa6bd">4.183 GeV &#183; Gen III &#183; Quark</text>
+<text x="1072" y="537" font-size="15" fill="#ff7a59" font-family="DejaVu Sans Mono">&#402; &#8776; 1.0e24 Hz</text>
+<path d="M 906 394 L 1032 394 L 1050 399" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="394" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="350" width="320" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="350" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1072" y="400" font-size="32" font-weight="700" fill="#ff7a59" font-family="DejaVu Sans Mono">t</text>
+<text x="1142" y="386" font-size="21" font-weight="600" fill="#e8edf5">Top quark</text>
+<text x="1142" y="410" font-size="15" fill="#9aa6bd">172.6 GeV &#183; Gen III &#183; Quark</text>
+<text x="1072" y="436" font-size="15" fill="#ff7a59" font-family="DejaVu Sans Mono">&#402; &#8776; 4.2e25 Hz</text>
+<text x="1710" y="358" text-anchor="end" font-size="22" font-weight="700" fill="#ff7a59">MASSON (matter) &#9654;</text>
+<text x="900.0" y="2642" text-anchor="middle" font-size="17" fill="#7e8ba3">Solid = observed particles　Dashed = theoretical predictions　Data: PDG 2024 &#183; CODATA</text>
+<text x="900.0" y="2668" text-anchor="middle" font-size="15" fill="#5a6680" font-family="DejaVu Sans Mono">Kaisheng Li &#183; Longji Li　EQT　|　frequency &#183; density &#183; gradient &#183; condensation &#183; co-evolution</text>
+</svg>

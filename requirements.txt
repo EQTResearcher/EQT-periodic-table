@@ -1,0 +1,2 @@
+# For regenerating the SVG figures from code/
+cairosvg>=2.5

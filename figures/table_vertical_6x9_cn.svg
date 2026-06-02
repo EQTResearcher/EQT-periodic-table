@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2700" viewBox="0 0 1800 2700" font-family="Noto Sans CJK SC">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e16"/><stop offset="1" stop-color="#0d1320"/></linearGradient>
+<linearGradient id="spec" x1="0" y1="1" x2="0" y2="0">
+ <stop offset="0" stop-color="#5d6cff"/><stop offset="0.25" stop-color="#4fb6ff"/><stop offset="0.45" stop-color="#3fd9a0"/>
+ <stop offset="0.62" stop-color="#ffe14d"/><stop offset="0.82" stop-color="#ff9d3c"/><stop offset="1" stop-color="#ff5c5c"/></linearGradient>
+<radialGradient id="vig" cx="0.5" cy="0.4" r="0.85"><stop offset="0.5" stop-color="#b07bff" stop-opacity="0.06"/><stop offset="1" stop-color="#b07bff" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1800" height="2700" fill="url(#bg)"/><rect width="1800" height="2700" fill="url(#vig)"/>
+<text x="900.0" y="130" text-anchor="middle" font-size="62" font-weight="900" fill="#e8edf5" letter-spacing="6">能量子 · 质量子</text>
+<text x="900.0" y="200" text-anchor="middle" font-size="46" font-weight="900" fill="#e8edf5" letter-spacing="14">周期表</text>
+<text x="900.0" y="250" text-anchor="middle" font-size="26" fill="#ffe14d" font-family="Noto Sans Mono CJK SC" letter-spacing="1">E = hƒ = mc²  =>  ƒ = mc²/h</text>
+<text x="900.0" y="298" text-anchor="middle" font-size="22" fill="#7e8ba3">以频率为统一坐标 · 力（左）与物质（右）同轴排列</text>
+<rect x="895.0" y="360" width="10" height="2190" rx="5" fill="url(#spec)" filter="url(#glow)"/>
+<line x1="90" y1="2550" x2="1710" y2="2550" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="2558" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">-34</tspan></text>
+<line x1="90" y1="2331" x2="1710" y2="2331" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="2339" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">-28</tspan></text>
+<line x1="90" y1="2112" x2="1710" y2="2112" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="2120" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">-22</tspan></text>
+<line x1="90" y1="1893" x2="1710" y2="1893" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1901" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">-16</tspan></text>
+<line x1="90" y1="1674" x2="1710" y2="1674" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1682" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">-10</tspan></text>
+<line x1="90" y1="1455" x2="1710" y2="1455" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1463" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">-4</tspan></text>
+<line x1="90" y1="1236" x2="1710" y2="1236" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1244" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">2</tspan></text>
+<line x1="90" y1="1017" x2="1710" y2="1017" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="1025" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">8</tspan></text>
+<line x1="90" y1="798" x2="1710" y2="798" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="806" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">14</tspan></text>
+<line x1="90" y1="579" x2="1710" y2="579" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="587" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">20</tspan></text>
+<line x1="90" y1="360" x2="1710" y2="360" stroke="#161f2e" stroke-width="1"/>
+<text x="922" y="368" font-size="21" fill="#5a6680" font-family="Noto Sans Mono CJK SC">10<tspan font-size="13" dy="-8">26</tspan></text>
+<text x="900.0" y="338" text-anchor="middle" font-size="22" fill="#ff7a6b" font-weight="600">▲ 高频 · 高能 · 短程（核/粒子尺度）</text>
+<text x="900.0" y="2594" text-anchor="middle" font-size="22" fill="#6675c8" font-weight="600">▼ 低频 · 低能 · 长程（宇宙尺度）</text>
+<text x="922" y="2594" font-size="19" fill="#7e8ba3">频率 ƒ (Hz)</text>
+<path d="M 894 2039 L 768 2039 L 750 2039" fill="none" stroke="#5d6cff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="2039" r="6" fill="#5d6cff" filter="url(#glow)"/>
+<rect x="450" y="1985" width="300" height="108" rx="13" fill="#111722" stroke="#5d6cff" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="744" y="1985" width="6" height="108" rx="3" fill="#5d6cff"/>
+<text x="472" y="2035" font-size="38" font-weight="700" fill="#5d6cff" font-family="Noto Sans Mono CJK SC">φ</text>
+<text x="542" y="2025" font-size="24" font-weight="600" fill="#e8edf5">暴胀子/标量场</text>
+<text x="542" y="2053" font-size="17" fill="#9aa6bd">暗能量 · 1e-4–1e-33 Hz</text>
+<text x="472" y="2081" font-size="16" fill="#7e8ba3">宇宙加速膨胀 · 预测</text>
+<path d="M 894 1236 L 768 1236 L 750 1236" fill="none" stroke="#4fb6ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="1236" r="6" fill="#4fb6ff" filter="url(#glow)"/>
+<rect x="450" y="1182" width="300" height="108" rx="13" fill="#111722" stroke="#4fb6ff" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="744" y="1182" width="6" height="108" rx="3" fill="#4fb6ff"/>
+<text x="472" y="1232" font-size="38" font-weight="700" fill="#4fb6ff" font-family="Noto Sans Mono CJK SC">G</text>
+<text x="542" y="1222" font-size="24" font-weight="600" fill="#e8edf5">引力子</text>
+<text x="542" y="1250" font-size="17" fill="#9aa6bd">引力 · &lt;1e3 Hz</text>
+<text x="472" y="1278" font-size="16" fill="#7e8ba3">宏观物质聚集 · 假设</text>
+<path d="M 894 1090 L 768 1090 L 750 1090" fill="none" stroke="#3fd9a0" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="1090" r="6" fill="#3fd9a0" filter="url(#glow)"/>
+<rect x="450" y="1036" width="300" height="108" rx="13" fill="#111722" stroke="#3fd9a0" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="744" y="1036" width="6" height="108" rx="3" fill="#3fd9a0"/>
+<text x="472" y="1086" font-size="38" font-weight="700" fill="#3fd9a0" font-family="Noto Sans Mono CJK SC">A'</text>
+<text x="542" y="1076" font-size="24" font-weight="600" fill="#e8edf5">暗光子</text>
+<text x="542" y="1104" font-size="17" fill="#9aa6bd">暗物质 · 1e3–1e10 Hz</text>
+<text x="472" y="1132" font-size="16" fill="#7e8ba3">暗物质相互作用 · 预测</text>
+<path d="M 894 762 L 768 762 L 750 762" fill="none" stroke="#ffe14d" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="762" r="6" fill="#ffe14d" filter="url(#glow)"/>
+<rect x="450" y="708" width="300" height="108" rx="13" fill="#111722" stroke="#ffe14d" stroke-width="2"/>
+<rect x="744" y="708" width="6" height="108" rx="3" fill="#ffe14d"/>
+<text x="472" y="758" font-size="38" font-weight="700" fill="#ffe14d" font-family="Noto Sans Mono CJK SC">γ</text>
+<text x="542" y="748" font-size="24" font-weight="600" fill="#e8edf5">光子</text>
+<text x="542" y="776" font-size="17" fill="#9aa6bd">电磁力 · 1e10–1e20 Hz</text>
+<text x="472" y="804" font-size="16" fill="#7e8ba3">电荷相互作用 · 已知</text>
+<path d="M 894 579 L 768 579 L 750 615" fill="none" stroke="#ff5c5c" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="579" r="6" fill="#ff5c5c" filter="url(#glow)"/>
+<rect x="450" y="561" width="300" height="108" rx="13" fill="#111722" stroke="#ff5c5c" stroke-width="2"/>
+<rect x="744" y="561" width="6" height="108" rx="3" fill="#ff5c5c"/>
+<text x="472" y="611" font-size="38" font-weight="700" fill="#ff5c5c" font-family="Noto Sans Mono CJK SC">g</text>
+<text x="542" y="601" font-size="24" font-weight="600" fill="#e8edf5">胶子</text>
+<text x="542" y="629" font-size="17" fill="#9aa6bd">强力 · ~1e20 Hz</text>
+<text x="472" y="657" font-size="16" fill="#7e8ba3">夸克禁闭成强子 · 已知</text>
+<path d="M 894 386 L 768 386 L 750 497" fill="none" stroke="#ff9d3c" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="386" r="6" fill="#ff9d3c" filter="url(#glow)"/>
+<rect x="450" y="443" width="300" height="108" rx="13" fill="#111722" stroke="#ff9d3c" stroke-width="2"/>
+<rect x="744" y="443" width="6" height="108" rx="3" fill="#ff9d3c"/>
+<text x="472" y="493" font-size="38" font-weight="700" fill="#ff9d3c" font-family="Noto Sans Mono CJK SC">W/Z</text>
+<text x="542" y="483" font-size="24" font-weight="600" fill="#e8edf5">W/Z玻色子</text>
+<text x="542" y="511" font-size="17" fill="#9aa6bd">弱力 · ~2e25 Hz</text>
+<text x="472" y="539" font-size="16" fill="#7e8ba3">味变过程, β衰变 · 已知</text>
+<path d="M 894 379 L 768 379 L 750 384" fill="none" stroke="#b07bff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="379" r="6" fill="#b07bff" filter="url(#glow)"/>
+<rect x="450" y="330" width="300" height="108" rx="13" fill="#111722" stroke="#b07bff" stroke-width="2"/>
+<rect x="744" y="330" width="6" height="108" rx="3" fill="#b07bff"/>
+<text x="472" y="380" font-size="38" font-weight="700" fill="#b07bff" font-family="Noto Sans Mono CJK SC">H</text>
+<text x="542" y="370" font-size="24" font-weight="600" fill="#e8edf5">希格斯玻色子</text>
+<text x="542" y="398" font-size="17" fill="#9aa6bd">质量生成 · ~3e25 Hz</text>
+<text x="472" y="426" font-size="16" fill="#7e8ba3">质量生成机制 · 已知</text>
+<text x="90" y="338" font-size="23" font-weight="700" fill="#b07bff" letter-spacing="1">◀ 能量子 ENERGON（力）</text>
+<path d="M 906 773 L 1032 773 L 1050 1540" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="773" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="1491" width="300" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="1491" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1074" y="1541" font-size="36" font-weight="700" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">νe</text>
+<text x="1146" y="1529" font-size="22" font-weight="600" fill="#e8edf5">电中微子</text>
+<text x="1146" y="1555" font-size="16" fill="#9aa6bd">&lt;2 eV · 第一代</text>
+<text x="1074" y="1581" font-size="16" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">ƒ ≈ 4.8e14 Hz</text>
+<path d="M 906 593 L 1032 593 L 1050 1434" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="593" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="1385" width="300" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="1385" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1074" y="1435" font-size="36" font-weight="700" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">νμ</text>
+<text x="1146" y="1423" font-size="22" font-weight="600" fill="#e8edf5">缪中微子</text>
+<text x="1146" y="1449" font-size="16" fill="#9aa6bd">&lt;0.17 MeV · 第二代</text>
+<text x="1074" y="1475" font-size="16" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">ƒ ≈ 4.1e19 Hz</text>
+<path d="M 906 576 L 1032 576 L 1050 1328" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="576" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="1279" width="300" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="1279" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1074" y="1329" font-size="36" font-weight="700" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">e</text>
+<text x="1146" y="1317" font-size="22" font-weight="600" fill="#e8edf5">电子</text>
+<text x="1146" y="1343" font-size="16" fill="#9aa6bd">0.511 MeV · 第一代</text>
+<text x="1074" y="1369" font-size="16" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">ƒ ≈ 1.2e20 Hz</text>
+<path d="M 906 569 L 1032 569 L 1050 1222" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="569" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="1173" width="300" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="1173" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1074" y="1223" font-size="36" font-weight="700" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">ντ</text>
+<text x="1146" y="1211" font-size="22" font-weight="600" fill="#e8edf5">陶中微子</text>
+<text x="1146" y="1237" font-size="16" fill="#9aa6bd">&lt;0.8 MeV · 第三代</text>
+<text x="1074" y="1263" font-size="16" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">ƒ ≈ 1.9e20 Hz</text>
+<path d="M 906 553 L 1032 553 L 1050 1116" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="553" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="1067" width="300" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="1067" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1074" y="1117" font-size="36" font-weight="700" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">u</text>
+<text x="1146" y="1105" font-size="22" font-weight="600" fill="#e8edf5">上夸克</text>
+<text x="1146" y="1131" font-size="16" fill="#9aa6bd">2.16 MeV · 第一代</text>
+<text x="1074" y="1157" font-size="16" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">ƒ ≈ 5.2e20 Hz</text>
+<path d="M 906 540 L 1032 540 L 1050 1010" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="540" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="961" width="300" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="961" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1074" y="1011" font-size="36" font-weight="700" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">d</text>
+<text x="1146" y="999" font-size="22" font-weight="600" fill="#e8edf5">下夸克</text>
+<text x="1146" y="1025" font-size="16" fill="#9aa6bd">4.70 MeV · 第一代</text>
+<text x="1074" y="1051" font-size="16" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">ƒ ≈ 1.1e21 Hz</text>
+<path d="M 906 493 L 1032 493 L 1050 904" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="493" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="855" width="300" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="855" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1074" y="905" font-size="36" font-weight="700" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">s</text>
+<text x="1146" y="893" font-size="22" font-weight="600" fill="#e8edf5">奇夸克</text>
+<text x="1146" y="919" font-size="16" fill="#9aa6bd">93.5 MeV · 第二代</text>
+<text x="1074" y="945" font-size="16" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">ƒ ≈ 2.3e22 Hz</text>
+<path d="M 906 491 L 1032 491 L 1050 798" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="491" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="749" width="300" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="749" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1074" y="799" font-size="36" font-weight="700" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">μ</text>
+<text x="1146" y="787" font-size="22" font-weight="600" fill="#e8edf5">缪子</text>
+<text x="1146" y="813" font-size="16" fill="#9aa6bd">105.7 MeV · 第二代</text>
+<text x="1074" y="839" font-size="16" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">ƒ ≈ 2.6e22 Hz</text>
+<path d="M 906 452 L 1032 452 L 1050 692" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="452" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="643" width="300" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="643" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1074" y="693" font-size="36" font-weight="700" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">c</text>
+<text x="1146" y="681" font-size="22" font-weight="600" fill="#e8edf5">粲夸克</text>
+<text x="1146" y="707" font-size="16" fill="#9aa6bd">1.273 GeV · 第二代</text>
+<text x="1074" y="733" font-size="16" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">ƒ ≈ 3.1e23 Hz</text>
+<path d="M 906 446 L 1032 446 L 1050 586" fill="none" stroke="#5ec8ff" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="446" r="5" fill="#5ec8ff" filter="url(#glow)"/>
+<rect x="1050" y="537" width="300" height="98" rx="13" fill="#111722" stroke="#5ec8ff" stroke-width="2"/>
+<rect x="1050" y="537" width="6" height="98" rx="3" fill="#5ec8ff"/>
+<text x="1074" y="587" font-size="36" font-weight="700" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">τ</text>
+<text x="1146" y="575" font-size="22" font-weight="600" fill="#e8edf5">陶子</text>
+<text x="1146" y="601" font-size="16" fill="#9aa6bd">1776.9 MeV · 第三代</text>
+<text x="1074" y="627" font-size="16" fill="#5ec8ff" font-family="Noto Sans Mono CJK SC">ƒ ≈ 4.3e23 Hz</text>
+<path d="M 906 433 L 1032 433 L 1050 480" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="433" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="431" width="300" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="431" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1074" y="481" font-size="36" font-weight="700" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">b</text>
+<text x="1146" y="469" font-size="22" font-weight="600" fill="#e8edf5">底夸克</text>
+<text x="1146" y="495" font-size="16" fill="#9aa6bd">4.183 GeV · 第三代</text>
+<text x="1074" y="521" font-size="16" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">ƒ ≈ 1.0e24 Hz</text>
+<path d="M 906 374 L 1032 374 L 1050 379" fill="none" stroke="#ff7a59" stroke-width="1.5" opacity="0.5"/>
+<circle cx="900" cy="374" r="5" fill="#ff7a59" filter="url(#glow)"/>
+<rect x="1050" y="330" width="300" height="98" rx="13" fill="#111722" stroke="#ff7a59" stroke-width="2"/>
+<rect x="1050" y="330" width="6" height="98" rx="3" fill="#ff7a59"/>
+<text x="1074" y="380" font-size="36" font-weight="700" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">t</text>
+<text x="1146" y="368" font-size="22" font-weight="600" fill="#e8edf5">顶夸克</text>
+<text x="1146" y="394" font-size="16" fill="#9aa6bd">172.6 GeV · 第三代</text>
+<text x="1074" y="420" font-size="16" fill="#ff7a59" font-family="Noto Sans Mono CJK SC">ƒ ≈ 4.2e25 Hz</text>
+<text x="1710" y="338" text-anchor="end" font-size="23" font-weight="700" fill="#ff7a59" letter-spacing="1">质量子 MASSON（物质）▶</text>
+<text x="900.0" y="2642" text-anchor="middle" font-size="17" fill="#7e8ba3">实线 = 已知粒子　虚线 = 理论预测　数据：PDG 2024 · CODATA</text>
+<text x="900.0" y="2668" text-anchor="middle" font-size="15" fill="#5a6680" font-family="Noto Sans Mono CJK SC">李开生 · 李龙基　EQT　|　频率 · 密度 · 梯度 · 凝结 · 共演化</text>
+</svg>
